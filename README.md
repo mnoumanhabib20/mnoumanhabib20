@@ -1,7 +1,7 @@
 <!-- Put this file in a PUBLIC repo named exactly like your username: mnoumanhabib20/mnoumanhabib20 -->
 
 <p align="center">
-  <img src="./banner.svg" alt="Turning Ideas Into Innovative Solutions" width="100%"/>
+  <img src="./banner.png" alt="Turning Ideas Into Innovative Solutions" width="100%"/>
 </p>
 
 <h1 align="center">Hi, I'm M Nouman Habib 👋</h1>
