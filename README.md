@@ -79,7 +79,7 @@ I'm a **BS Artificial Intelligence** student at **NUTECH**, passionate about tec
       <img src="https://img.shields.io/badge/Next.js-0d1117?logo=nextdotjs&logoColor=white" />
     </td>
     <td width="50%">
-      <h3>📅 <a href="https://github.com/mnoumanhabib20/Teacher-Student-Attendance">Teacher-Student-Attendance</a></h3>
+      <h3>📅 <a href="https://mnoumanhabib20.github.io/student-ams/">Teacher-Student-Attendance</a></h3>
       A modern attendance system for teachers with a clean UI.<br/><br/>
       <img src="https://img.shields.io/badge/C++-0d1117?logo=cplusplus&logoColor=00599C" />
     </td>
