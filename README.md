@@ -1,12 +1,20 @@
 <div align="center">
 
-<img src="./banner.png" alt="Turning Ideas Into Innovative Solutions" width="100%">
-
 <h1>M Nouman Habib</h1>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=4CC9F0&center=true&vCenter=true&width=760&height=40&lines=Aspiring+AI+Engineer;AI+%26+Automation+%7C+Machine+Learning;Full+Stack+Developer+(in+progress);BS+Artificial+Intelligence+%40+NUTECH" alt="Aspiring AI Engineer · AI & Automation · Machine Learning · Full Stack">
 
-<br><br>
+<br>
+<p align="center">
+  <span style="color: #00BFFF; font-size: 22px;">
+    Architecting Intelligent Futures Through Artificial Intelligence, Advanced Computing & Next-Generation Technologies.
+  </span>
+<p align="center">
+  🔹&nbsp; DEVELOPER
+  🔹&nbsp; LEARNER
+  🔹&nbsp; BUILDER  
+    
+</p>
 
 <img src="./assets/hud.svg" alt="Animated 3D neural core with a terminal summary of what I am studying, building and learning" width="100%">
 
@@ -18,7 +26,7 @@
 <img src="https://img.shields.io/badge/focus-AI%20Automation-4cc9f0?style=flat-square&labelColor=0b1224">
 <img src="https://komarev.com/ghpvc/?username=mnoumanhabib20&style=flat-square&color=1f6feb&labelColor=0b1224&label=PROFILE+VIEWS">
 
-<br><br>
+<br> <br>
 
 [About](#about) &nbsp;·&nbsp; [What I Build](#build) &nbsp;·&nbsp; [Stack](#stack) &nbsp;·&nbsp; [Projects](#projects) &nbsp;·&nbsp; [Activity](#activity) &nbsp;·&nbsp; [Contact](#contact)
 
