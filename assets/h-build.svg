@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 60" width="1200" height="60" role="img" aria-label="What I Build">
+<defs>
+<linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4cc9f0"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+<linearGradient id="m" gradientUnits="userSpaceOnUse" x1="-400" x2="0" y1="0" y2="0"><stop offset="0" stop-color="#4cc9f0" stop-opacity="0"/><stop offset=".5" stop-color="#4cc9f0"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/><animate attributeName="x1" values="-400;1200" dur="4s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1600" dur="4s" repeatCount="indefinite"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="1199" height="55" rx="12" fill="#070b18" stroke="#14305a"/>
+<rect x="0" y="12" width="5" height="32" rx="2.5" fill="url(#a)"/>
+<g transform="translate(28 16) scale(1.0000)" fill="none" stroke="#4cc9f0" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></g>
+<text x="68" y="34" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" font-weight="700" fill="#8b5cf6">02</text>
+<rect x="96" y="18" width="1.5" height="20" fill="#1c2a5a"/>
+<text x="114" y="36" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="5" fill="#e8ecff">WHAT I BUILD</text>
+<circle cx="1090" cy="28" r="3.2" fill="#1c2a5a"/><circle cx="1105" cy="28" r="3.2" fill="#4cc9f0"/><circle cx="1120" cy="28" r="3.2" fill="#1c2a5a"/><circle cx="1135" cy="28" r="3.2" fill="#1c2a5a"/><circle cx="1150" cy="28" r="3.2" fill="#1c2a5a"/><circle cx="1165" cy="28" r="3.2" fill="#1c2a5a"/>
+<rect x="12" y="52" width="1176" height="1.5" fill="#14305a"/>
+<rect x="12" y="52" width="1176" height="1.5" fill="url(#m)"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-label="3D contribution map placeholder">
+<rect width="1000" height="260" rx="16" fill="#070b18" stroke="#14305a"/>
+<text x="500" y="120" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="18" fill="#4cc9f0" text-anchor="middle" letter-spacing="2">3D CONTRIBUTION MAP · INITIALIZING</text>
+<text x="500" y="152" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="13" fill="#8b97c9" text-anchor="middle">Actions → GitHub-Profile-3D-Contrib → Run workflow</text>
+<rect x="380" y="176" width="240" height="4" rx="2" fill="#12204a"/><rect x="380" y="176" width="80" height="4" rx="2" fill="#8b5cf6"><animate attributeName="x" values="380;540;380" dur="2.4s" repeatCount="indefinite"/></rect>
+</svg>
